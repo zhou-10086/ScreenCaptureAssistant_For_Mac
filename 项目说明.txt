@@ -1,0 +1,19 @@
+录屏助手开源项目已在本地整理完成。
+
+项目目录：/Users/yanxi/Documents/ChatGPT/test/screen-recorder
+源码压缩包：录屏助手-开源项目源码.zip（包含源码、许可证、文档、测试与 GitHub 配置）
+安装包：ScreenRecorder-1.0.1-arm64.dmg
+应用 ZIP：ScreenRecorder-1.0.1-arm64.zip
+文件校验：ScreenRecorder-1.0.1-arm64.sha256
+
+验证结果：5 项音频混合测试通过；release 构建、图标生成、临时签名、ZIP/DMG 打包与校验通过。
+Git 本地首次提交：66c1daa。
+
+当前尚未在 GitHub 创建或发布仓库。
+建议仓库名：screen-recorder；账号：zhou-10086。
+GitHub 现有连接可识别账号但不提供创建仓库工具，浏览器未登录。
+登录 GitHub 后可继续创建公开仓库并推送；也可以先手动创建空仓库，再交给助手继续上传。
+
+许可证为 GPL-3.0-only；本项目免费提供，但此许可证允许商业用途，并非禁止收费许可证。
+没有包含私人证书、钥匙串、旧构建脚本中的固定密码、用户录屏、日志或对话全文。
+未改动原项目源码和已安装应用。
